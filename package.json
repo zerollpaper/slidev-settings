@@ -1,0 +1,29 @@
+{
+  "name": "slidev-theme-seminar",
+  "version": "0.1.1",
+  "private": true,
+  "license": "MIT",
+  "description": "Slidev theme and starter for research presentations",
+  "files": ["layouts", "styles", "scripts/present.mjs"],
+  "bin": {
+    "slidev-present": "./scripts/present.mjs"
+  },
+  "scripts": {
+    "dev": "slidev",
+    "present": "node scripts/present.mjs",
+    "export:pdf": "slidev export"
+  },
+  "devDependencies": {
+    "@slidev/cli": "53.2.1",
+    "playwright-chromium": "1.65.1"
+  },
+  "slidev": {
+    "colorSchema": "light",
+    "defaults": {
+      "aspectRatio": "16/9",
+      "canvasWidth": 1280,
+      "transition": "none",
+      "fonts": { "provider": "none" }
+    }
+  }
+}
