@@ -34,7 +34,7 @@ npm run present
 
 ## 原稿の書き方
 
-- 表紙の frontmatter に `layout: cover` を指定し、発表者と日付を `cover-meta` に置く。本文は既定のレイアウトを使う。
+- 表紙の frontmatter に `layout: cover` を指定し、発表者と日付を `cover-meta` に置く。本文は既定のレイアウトを使う。表紙は無番号で、次のスライドが表示番号1になる。表紙なしの発表は先頭に `layout: default` を指定すると1から始まる。
 - 2カラムは `two-col-block` の直下に左右の `div` を置く。グラフを中央に置くときは `research-plot` で囲む。
 - 強調は `accent`、出典は `source` を使う。英語の発表では先頭の frontmatter に `lang: en` と `defaults: { lang: en }` を置く。1枚だけ言語を変えるときは、そのページの frontmatter に `lang` を指定する。
 - 数式は KaTeX で表示する。MathJax の原稿を移すときは、コマンドの対応と長い式の収まりをPDFでも確認する。
